@@ -78,7 +78,9 @@ function CollectionatorReplicateBuyCheapestMixin:BuyOrStart()
   -- Item focussed and queried, attempt to buy
   else
     self.SkipButton:Disable()
-    self.BuyButton:Disable()
+    C_Timer.After(0, function()
+      self.BuyButton:Disable()
+    end)
     self:UpdateActionText(COLLECTIONATOR_L_PROCESSING)
 
     Auctionator.EventBus:Fire(self, Collectionator.Events.PurchaseAttempted, self.purchaseData.auctionID, self.purchaseData.itemLink)

@@ -1,4 +1,4 @@
-## Interface: 120105, 50504, 16001
+## Interface: 120107, 50505, 16001
 ## Title: Collectionator
 ## Version: @project-version@
 ## Author: plusmouse
